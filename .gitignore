@@ -1,0 +1,52 @@
+# Python cache and generated files
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Secrets and environment variables
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+
+# API keys and credentials
+credentials.json
+secrets.json
+
+# Local databases and generated outputs
+*.db
+*.sqlite
+*.sqlite3
+logs/
+tmp/
+temp/
+
+# Jupyter generated files
+.ipynb_checkpoints/
+
+# Editors
+.vscode/
+.idea/
+
+# AI tool configuration
+.claude/
+
+# Operating-system files
+.DS_Store
+Thumbs.db
+
+# Windows and Linux user configuration
+.bash_history
+.gitconfig
+.ssh/
+.cache/
+.local/
+.config/
