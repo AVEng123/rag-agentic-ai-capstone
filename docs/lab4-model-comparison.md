@@ -141,8 +141,65 @@ The reference alone does not prove that redundant stationary Kavach Ethernet rin
 
 ## Quality assessment and default-model decision
 
-TODO: Manually assess accuracy against the primary sources, especially hard Q9 and Q10.
 
-TODO: Quote one meaningful contrasting answer pair and explain the difference.
 
-TODO: Choose the default model based on observed quality, total/average cost, and the $0.01 budget.
+
+## Final engineering assessment
+
+### Observed answer quality
+
+The comparison evaluated ten Indian railway engineering questions
+using identical reference excerpts for GPT-4o-mini and GPT-4o.
+
+For Q9, both models correctly distinguished Kavach's SPAD protection
+function from authorization to proceed beyond a stop signal.
+GPT-4o explicitly noted that the reference did not provide
+case-specific movement instructions.
+
+For Q10, both models correctly recognized that redundant Ethernet
+rings alone cannot establish complete system safety or availability
+under every possible failure condition.
+
+These observations cover the two difficult questions. A complete
+source-by-source accuracy assessment of all ten answers remains
+necessary before claiming comprehensive quality equivalence.
+
+### Cost assessment
+
+GPT-4o-mini:
+- Total estimated cost: USD 0.00044820
+- Average estimated cost: USD 0.00004482
+
+GPT-4o:
+- Total estimated cost: USD 0.00797000
+- Average estimated cost: USD 0.00079700
+
+GPT-4o cost approximately 17.8 times more in this experiment.
+
+Both models remained below the USD 0.01 average-answer budget.
+Costs use the configured model pricing rates and should be
+reconciled with current provider pricing.
+
+### Default-model decision
+
+GPT-4o-mini is selected as the initial default model for the capstone.
+
+Rationale:
+- Lower observed cost.
+- Acceptable responses on the two difficult questions reviewed.
+- No demonstrated quality advantage sufficient to justify
+  GPT-4o's higher cost in those questions.
+- Compatibility with the existing Week 4 implementation.
+
+This decision applies to the capstone experiment only.
+It does not establish suitability for safety-critical railway
+operations without additional evaluation and validation.
+
+### Evaluation limitations
+
+The benchmark uses manually supplied reference excerpts.
+It does not evaluate automatic document retrieval or end-to-end
+RAG grounding.
+
+The ten-question sample is small, and the qualitative review
+above focuses on Q9 and Q10.
