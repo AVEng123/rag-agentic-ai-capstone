@@ -141,30 +141,45 @@ The reference alone does not prove that redundant stationary Kavach Ethernet rin
 
 ## Quality assessment and default-model decision
 
+### Engineering assessment
 
+Ten Indian railway engineering questions were evaluated using
+identical reference excerpts for GPT-4o-mini and GPT-4o.
 
+The two difficult questions were reviewed in detail.
 
-## Final engineering assessment
+Q9 - Kavach and signal passing at danger:
 
-### Observed answer quality
+Both models distinguished Kavach's protection function from
+authorization to proceed beyond a stop signal.
 
-The comparison evaluated ten Indian railway engineering questions
-using identical reference excerpts for GPT-4o-mini and GPT-4o.
+GPT-4o explicitly acknowledged that the reference did not
+provide case-specific movement instructions.
 
-For Q9, both models correctly distinguished Kavach's SPAD protection
-function from authorization to proceed beyond a stop signal.
-GPT-4o explicitly noted that the reference did not provide
-case-specific movement instructions.
+Q10 - Stationary Kavach network redundancy:
 
-For Q10, both models correctly recognized that redundant Ethernet
-rings alone cannot establish complete system safety or availability
-under every possible failure condition.
+Both models correctly recognized that redundant Ethernet
+rings do not independently guarantee uninterrupted safe
+operation under every possible network failure.
 
-These observations cover the two difficult questions. A complete
-source-by-source accuracy assessment of all ten answers remains
-necessary before claiming comprehensive quality equivalence.
+Both identified the need for engineering verification and
+testing.
 
-### Cost assessment
+### Comparative quality
+
+The two models produced broadly consistent answers on
+the two difficult questions reviewed.
+
+GPT-4o provided slightly more explicit qualification of
+the available evidence.
+
+The observed difference was not sufficient to demonstrate
+a meaningful quality advantage for this experiment.
+
+The remaining eight responses have not received a complete
+source-by-source accuracy assessment.
+
+### Cost comparison
 
 GPT-4o-mini:
 - Total estimated cost: USD 0.00044820
@@ -174,32 +189,37 @@ GPT-4o:
 - Total estimated cost: USD 0.00797000
 - Average estimated cost: USD 0.00079700
 
-GPT-4o cost approximately 17.8 times more in this experiment.
+GPT-4o was approximately 17.8 times more expensive.
 
-Both models remained below the USD 0.01 average-answer budget.
-Costs use the configured model pricing rates and should be
-reconciled with current provider pricing.
+Both models met the USD 0.01 average-answer budget.
+
+Costs are calculated using configured token pricing and
+require confirmation against current provider rates.
 
 ### Default-model decision
 
-GPT-4o-mini is selected as the initial default model for the capstone.
+Selected default: GPT-4o-mini
 
-Rationale:
-- Lower observed cost.
-- Acceptable responses on the two difficult questions reviewed.
-- No demonstrated quality advantage sufficient to justify
-  GPT-4o's higher cost in those questions.
-- Compatibility with the existing Week 4 implementation.
+Reasons:
 
-This decision applies to the capstone experiment only.
-It does not establish suitability for safety-critical railway
-operations without additional evaluation and validation.
+1. Significantly lower observed cost.
+2. Appropriate responses on the two difficult questions reviewed.
+3. No demonstrated quality improvement sufficient to justify
+   GPT-4o's higher cost in those questions.
+4. Compatibility with the existing capstone architecture.
 
-### Evaluation limitations
+GPT-4o remains an alternative for further quality evaluation.
 
-The benchmark uses manually supplied reference excerpts.
-It does not evaluate automatic document retrieval or end-to-end
-RAG grounding.
+### Limitations
 
-The ten-question sample is small, and the qualitative review
-above focuses on Q9 and Q10.
+This comparison uses manually supplied reference excerpts,
+not automatic document retrieval.
+
+It does not validate an end-to-end RAG retrieval pipeline.
+
+The sample contains only ten questions.
+
+The detailed qualitative review focuses on Q9 and Q10.
+
+The results do not establish suitability for safety-critical
+railway operations without additional verification.
