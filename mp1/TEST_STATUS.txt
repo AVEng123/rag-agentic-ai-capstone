@@ -1,0 +1,27 @@
+Week 5 Mini Project - Test Results
+
+Student: Shubham Pandey
+Execution Date: 25 December 2026
+Environment: Vocareum
+Python Version: 3.10.14
+
+Offline Tests: Passed
+
+Extraction Model: gpt-4o-mini
+Evaluation Model: gpt-4o
+
+Total Extraction Calls: 40
+Successful Extraction Calls: 40
+Successful JSON Parsing: 40
+Successful Judge Evaluations: 40
+
+Accuracy:
+Zero-shot: 93.3%
+Few-shot: 100%
+Structured: 96.7%
+Chain-of-thought: 90%
+
+Best Result: Few-shot prompting
+
+Observation:
+Chain-of-thought returned 0 instead of null for J10.
